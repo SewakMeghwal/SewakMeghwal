@@ -6,7 +6,7 @@
 
 <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="400" alt="Coding GIF" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Django+%26+Django+REST+Framework+Developer;Flutter+App+Developer;Building+AI+and+Real-World+Projects;Always+Learning+New+Technologies" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Django+%26+Django+REST+Framework+Developer;Building+AI+and+Real-World+Projects;Always+Learning+New+Technologies" alt="Typing SVG" />
 
 </div>
 
