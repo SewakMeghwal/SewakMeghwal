@@ -44,7 +44,7 @@
 
 Voice & Chat Bot with interactive 3D UI, voice recognition, and modern AI-powered conversation experience.
 
-🔗 GitHub: [https://github.com/sewak-meghwal/ChatoraAI](https://github.com/sewak-meghwal/ChatoraAI)
+🔗 GitHub: [https://github.com/sewakmeghwal/ChatoraAI](https://github.com/sewakmeghwal/ChatoraAI)
 🌐 Live Demo: [https://chatoraa.netlify.app/](https://chatoraa.netlify.app/)
 
 ---
@@ -53,7 +53,7 @@ Voice & Chat Bot with interactive 3D UI, voice recognition, and modern AI-powere
 
 Full-stack blogging platform built using Django, JavaScript, and SQLite with authentication and content management features.
 
-🔗 GitHub: [https://github.com/sewak-meghwal/Blogs](https://github.com/sewak-meghwal/Blogs)
+🔗 GitHub: [https://github.com/sewakmeghwal/Blogs](https://github.com/sewakmeghwal/Blogs)
 🌐 Live Demo: [https://sewak.pythonanywhere.com](https://sewak.pythonanywhere.com)
 
 ---
@@ -62,7 +62,7 @@ Full-stack blogging platform built using Django, JavaScript, and SQLite with aut
 
 Portable laptop solution with optimized hardware/software integration for productivity and lightweight computing.
 
-🔗 GitHub: [https://github.com/sewak-meghwal/Mobile-laptop](https://github.com/sewak-meghwal/Mobile-laptop)
+🔗 GitHub: [https://github.com/sewakmeghwal/Mobile-laptop](https://github.com/sewakmeghwal/Mobile-laptop)
 🌐 Live Demo: [https://mobile-laptop.onrender.com/](https://mobile-laptop.onrender.com/)
 
 ---
@@ -71,7 +71,7 @@ Portable laptop solution with optimized hardware/software integration for produc
 
 Social media application developed using Django REST Framework backend and React frontend.
 
-🔗 GitHub: [https://github.com/sewak-meghwal/Connect-App](https://github.com/sewak-meghwal/Connect-App)
+🔗 GitHub: [https://github.com/sewakmeghwal/Connect-App](https://github.com/sewakmeghwal/Connect-App)
 
 ---
 
@@ -79,7 +79,7 @@ Social media application developed using Django REST Framework backend and React
 
 Python & Pygame based typing speed tester with real-time WPM calculation and accuracy tracking.
 
-🔗 GitHub: [https://github.com/sewak-meghwal/Typping-Speed-Test-Game](https://github.com/sewak-meghwal/Typping-Speed-Test-Game)
+🔗 GitHub: [https://github.com/sewakmeghwal/Typping-Speed-Test-Game](https://github.com/sewakmeghwal/Typping-Speed-Test-Game)
 
 ---
 
@@ -87,7 +87,7 @@ Python & Pygame based typing speed tester with real-time WPM calculation and acc
 
 RESTful task management API with authentication, member management, and task status tracking.
 
-🔗 GitHub: [https://github.com/sewak-meghwal/Task-Management](https://github.com/sewak-meghwal/Task-Management)
+🔗 GitHub: [https://github.com/sewakmeghwal/Task-Management](https://github.com/sewakmeghwal/Task-Management)
 
 ---
 
@@ -95,7 +95,7 @@ RESTful task management API with authentication, member management, and task sta
 
 Video processing utility for editing brightness, contrast, zoom, and visual enhancements.
 
-🔗 GitHub: [https://github.com/sewak-meghwal/Video_Processor](https://github.com/sewak-meghwal/Video_Processor)
+🔗 GitHub: [https://github.com/sewakmeghwal/Video_Processor](https://github.com/sewakmeghwal/Video_Processor)
 
 ---
 
@@ -103,7 +103,7 @@ Video processing utility for editing brightness, contrast, zoom, and visual enha
 
 Task management application built with Python for organizing and tracking daily activities.
 
-🔗 GitHub: [https://github.com/sewak-meghwal/To-Do](https://github.com/sewak-meghwal/To-Do)
+🔗 GitHub: [https://github.com/sewakmeghwal/To-Do](https://github.com/sewakmeghwal/To-Do)
 
 ---
 
@@ -111,9 +111,9 @@ Task management application built with Python for organizing and tracking daily 
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=sewak-meghwal&show_icons=true&theme=tokyonight" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=sewakmeghwal&show_icons=true&theme=tokyonight" />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sewak-meghwal&layout=compact&theme=tokyonight" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sewakmeghwal&layout=compact&theme=tokyonight" />
 
 </div>
 
@@ -123,7 +123,7 @@ Task management application built with Python for organizing and tracking daily 
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=sewak-meghwal&theme=tokyonight" />
+<img src="https://streak-stats.demolab.com?user=sewakmeghwal&theme=tokyonight" />
 
 </div>
 
@@ -138,11 +138,11 @@ Task management application built with Python for organizing and tracking daily 
 ## 🌐 Connect With Me
 
 <p align="left">
-<a href="https://github.com/sewak-meghwal" target="blank">
+<a href="https://github.com/sewakmeghwal" target="blank">
 <img align="center" src="https://skillicons.dev/icons?i=github" height="40" />
 </a>
 &nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/sewak-meghwal-837244232/" target="blank">
+<a href="https://www.linkedin.com/in/sewakmeghwal-837244232/" target="blank">
 <img align="center" src="https://skillicons.dev/icons?i=linkedin" height="40" />
 </a>
 &nbsp;&nbsp;
@@ -150,11 +150,11 @@ Task management application built with Python for organizing and tracking daily 
 <img align="center" src="https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge" height="30" />
 </a>
 &nbsp;&nbsp;
-<a href="https://github.com/sewak-meghwal" target="blank">
+<a href="https://github.com/sewakmeghwal" target="blank">
 <img align="center" src="https://skillicons.dev/icons?i=github" height="40" />
 </a>
 &nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/sewak-meghwal-837244232/" target="blank">
+<a href="https://www.linkedin.com/in/sewakmeghwal-837244232/" target="blank">
 <img align="center" src="https://skillicons.dev/icons?i=linkedin" height="40" />
 </a>
 </p>
@@ -163,7 +163,7 @@ Task management application built with Python for organizing and tracking daily 
 
 ## 🏆 Profile Views
 
-![](https://komarev.com/ghpvc/?username=sewak-meghwal\&color=blue)
+![](https://komarev.com/ghpvc/?username=sewakmeghwal\&color=blue)
 
 ---
 
